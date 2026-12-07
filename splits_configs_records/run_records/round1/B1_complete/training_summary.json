@@ -1,0 +1,15 @@
+{
+ "experiment": "B1_complete",
+ "model": "complete",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 9,
+ "best_epoch": 1,
+ "best_val_dice_soft_global": 0.46990443053493,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 799.3725032806396,
+ "total_hours": 2.0105773608552084,
+ "parameters": 2769480,
+ "device": "GPU",
+ "gpu": "Tesla T4"
+}

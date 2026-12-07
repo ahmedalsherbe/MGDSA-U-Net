@@ -1,0 +1,13 @@
+{
+ "n_images": 19163,
+ "n_masks": 19163,
+ "n_ct_volumes": 131,
+ "n_ct_masks": 131,
+ "n_exported_volumes": 131,
+ "image_without_mask": 0,
+ "mask_without_image": 0,
+ "duplicate_keys": 0,
+ "ct_without_mask": [],
+ "mask_without_ct": [],
+ "exported_volume_without_ct": []
+}

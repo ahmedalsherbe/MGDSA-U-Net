@@ -1,0 +1,17 @@
+{
+ "experiment": "S7_attention_unet_seed2",
+ "model": "attention_unet",
+ "data": "tumour",
+ "seed": 2028,
+ "batch_size": 4,
+ "max_epochs": 50,
+ "epochs_run": 13,
+ "best_epoch": 5,
+ "best_val_dice_soft_global": 0.5180955742606896,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 62.44523024559021,
+ "total_hours": 0.22924909114837647,
+ "parameters": 1969117,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

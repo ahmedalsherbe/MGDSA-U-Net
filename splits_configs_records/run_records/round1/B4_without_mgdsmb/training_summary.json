@@ -1,0 +1,15 @@
+{
+ "experiment": "B4_without_mgdsmb",
+ "model": "without_mgdsmb",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 20,
+ "best_epoch": 12,
+ "best_val_dice_soft_global": 0.4270738264542356,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 279.3258317708969,
+ "total_hours": 1.5096296234263313,
+ "parameters": 2148545,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

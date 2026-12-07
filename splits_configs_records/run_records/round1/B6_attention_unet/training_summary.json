@@ -1,0 +1,15 @@
+{
+ "experiment": "B6_attention_unet",
+ "model": "attention_unet",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 12,
+ "best_epoch": 4,
+ "best_val_dice_soft_global": 0.4969394574049402,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 63.71266174316406,
+ "total_hours": 0.21564841945966085,
+ "parameters": 1969117,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

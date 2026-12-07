@@ -1,0 +1,17 @@
+{
+ "experiment": "S4_refined_no_merge",
+ "model": "refined_r2_no_merge",
+ "data": "tumour",
+ "seed": 2026,
+ "batch_size": 4,
+ "max_epochs": 50,
+ "epochs_run": 11,
+ "best_epoch": 3,
+ "best_val_dice_soft_global": 0.4817404226078511,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 111.01746726036072,
+ "total_hours": 0.343880650334888,
+ "parameters": 2058536,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

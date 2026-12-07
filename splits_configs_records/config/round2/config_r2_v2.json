@@ -1,0 +1,287 @@
+{
+ "augmentation": {
+  "brightness": 0.1,
+  "contrast": 0.1,
+  "enabled": true,
+  "flips": false,
+  "rotation_degrees": 10.0,
+  "scale_range": [
+   0.9,
+   1.1
+  ],
+  "shift_fraction": 0.05
+ },
+ "config_version": "r2_v2",
+ "evaluation": {
+  "alpha": 0.05,
+  "bootstrap_resamples": 10000,
+  "inference_batch_size": 4,
+  "lesion_size_bins_mm": [
+   10,
+   20
+  ],
+  "low_contrast_threshold": 15,
+  "old_models_on_test_u": [
+   "complete",
+   "unet",
+   "unet_run2",
+   "without_merge",
+   "without_mgdsmb",
+   "standard_cbam",
+   "with_1x1_conv"
+  ]
+ },
+ "image_size": 256,
+ "label_tumour": 2,
+ "preprocessing": {
+  "histogram_bins": 100,
+  "image_resize": "PIL default (bicubic)",
+  "jpeg_quality": 90,
+  "mask_resize": "nearest",
+  "rotate_90": true,
+  "windows_width_level": [
+   [
+    150,
+    30
+   ],
+   [
+    200,
+    60
+   ]
+  ]
+ },
+ "protocol_b": {
+  "n_validation_volumes": 13,
+  "split_seed": 2026,
+  "test_s_volumes": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "test_u_volumes": [
+   8,
+   9,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99
+  ]
+ },
+ "round1": {
+  "config_file": "config_v2.json",
+  "config_hash": "2a3101e04b5e",
+  "experiments": {
+   "B1_complete": "complete",
+   "B2_unet": "unet",
+   "B3_without_merge": "without_merge",
+   "B4_without_mgdsmb": "without_mgdsmb",
+   "B5_standard_cbam": "standard_cbam",
+   "B6_attention_unet": "attention_unet",
+   "B7_unet3plus": "unet3plus"
+  }
+ },
+ "round2": {
+  "cleanup": {
+   "choice": "highest mean per-patient validation Dice of B2_unet; ties go to the smaller value",
+   "min_component_ml_options": [
+    0.0,
+    0.05,
+    0.1,
+    0.5
+   ]
+  },
+  "frozen_on": "2026-11-15",
+  "gates": {
+   "gate_b_margin": 0.01,
+   "r2_over_r1_margin": 0.01
+  },
+  "inference_batch_size": 8,
+  "jobs": [
+   {
+    "data": "liver",
+    "id": "C1_liver",
+    "model": "liver_unet",
+    "seed_offset": 0,
+    "stage": "core"
+   },
+   {
+    "data": "tumour",
+    "id": "C2_refined_r1",
+    "model": "refined_r1",
+    "seed_offset": 0,
+    "stage": "core"
+   },
+   {
+    "data": "tumour",
+    "id": "C3_refined_r2",
+    "model": "refined_r2",
+    "seed_offset": 0,
+    "stage": "core"
+   },
+   {
+    "data": "tumour",
+    "id": "C4_unet_seed1",
+    "model": "unet",
+    "seed_offset": 1,
+    "stage": "core"
+   },
+   {
+    "data": "tumour",
+    "id": "S1_refined_no_attention",
+    "model": "refined_chosen_no_attention",
+    "seed_offset": 0,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S2_refined_seed1",
+    "model": "refined_chosen",
+    "seed_offset": 1,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S3_refined_seed2",
+    "model": "refined_chosen",
+    "seed_offset": 2,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S4_refined_no_merge",
+    "model": "refined_chosen_no_merge",
+    "seed_offset": 0,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S5_unet_seed2",
+    "model": "unet",
+    "seed_offset": 2,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S6_attention_unet_seed1",
+    "model": "attention_unet",
+    "seed_offset": 1,
+    "stage": "strengthening"
+   },
+   {
+    "data": "tumour",
+    "id": "S7_attention_unet_seed2",
+    "model": "attention_unet",
+    "seed_offset": 2,
+    "stage": "strengthening"
+   }
+  ],
+  "liver": {
+   "batch_size": 16,
+   "gate_mean_liver_dice": 0.9,
+   "gate_tumour_coverage": 0.99,
+   "input_size": 128,
+   "max_epochs": 30,
+   "nonliver_ratio": 1.0,
+   "region_choice": "the setting with the smallest total validation region volume among those with mean liver Dice >= 0.90 and tumour coverage >= 0.99 (Gate A)",
+   "region_options": {
+    "dilation_mm": [
+     10.0,
+     15.0,
+     20.0,
+     30.0
+    ],
+    "keep_components": [
+     1,
+     2
+    ]
+   }
+  },
+  "plan": "Final Execution Plan, audited 15 Nov 2026",
+  "refined": {
+   "attention_ratio": 8,
+   "deep_supervision_weights": {
+    "main": 1.0,
+    "side_128": 0.5,
+    "side_64": 0.25
+   },
+   "head_channels": 32,
+   "merge_aggregation_kernel": 1,
+   "merge_channels_per_input": 32,
+   "merge_output_channels": 64,
+   "spatial_kernel": 7
+  },
+  "statistics": {
+   "families": [
+    "overall Friedman (8 first runs)",
+    "pipeline effect (Holm across 8)",
+    "key secondary vs U-Net (Holm across 4)",
+    "refined ablation (Holm across 2)",
+    "original design after clean-up (Holm across 6)",
+    "seed-averaged sensitivity (Holm across 3)"
+   ],
+   "noninferiority_margin": -0.02,
+   "primary": "chosen refined (first run) vs B1_complete, B2_unet, B6_attention_unet; Wilcoxon; Holm across 3; patient bootstrap 95% CI; better only if Holm p < alpha and the CI excludes 0",
+   "unit": "patient (3D Dice after clean-up, 30 test patients with tumour)"
+  }
+ },
+ "seed": 2026,
+ "smoke_test": {
+  "batch_size": 1,
+  "bootstrap_resamples": 200,
+  "enabled": false,
+  "max_epochs": 2,
+  "max_slices_per_test_volume": 12,
+  "max_train_slices": 24,
+  "max_valid_slices": 8,
+  "test_s_volumes": 1,
+  "test_u_volumes": 1
+ },
+ "threshold": 0.5,
+ "training": {
+  "batch_size": 4,
+  "early_stopping_patience": 8,
+  "keep_last_best_snapshots": 3,
+  "keep_last_epoch_checkpoints": 2,
+  "learning_rate": 0.0001,
+  "loss": "soft_dice_batch",
+  "lr_factor": 0.1,
+  "lr_min": 1e-05,
+  "lr_patience": 3,
+  "max_epochs": 50,
+  "min_delta": 0.0001,
+  "monitor": "val_dice_soft_global",
+  "optimizer": "adam",
+  "smooth": 1.0,
+  "train_slices": "tumour",
+  "validation_batch_size": 4
+ }
+}

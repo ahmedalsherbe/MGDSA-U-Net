@@ -1,0 +1,18 @@
+{
+ "time": "2026-11-09T09:45:34",
+ "device": "GPU",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "python": "3.13.16",
+ "tensorflow": "2.21.0",
+ "keras": "3.13.2",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "scipy": "1.16.3",
+ "sklearn": "1.6.1",
+ "nibabel": "5.4.2",
+ "pillow": "11.3.0",
+ "matplotlib": "3.10.0",
+ "config_version": "v2",
+ "config_hash": "2a3101e04b5e",
+ "smoke_test": false
+}

@@ -1,0 +1,15 @@
+{
+ "experiment": "B7_unet3plus",
+ "model": "unet3plus",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 11,
+ "best_epoch": 3,
+ "best_val_dice_soft_global": 0.5363571282365164,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 165.17804503440857,
+ "total_hours": 0.5111644671360651,
+ "parameters": 1692897,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

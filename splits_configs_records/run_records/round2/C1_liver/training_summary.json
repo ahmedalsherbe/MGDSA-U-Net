@@ -1,0 +1,17 @@
+{
+ "experiment": "C1_liver",
+ "model": "liver_unet",
+ "data": "liver",
+ "seed": 2026,
+ "batch_size": 16,
+ "max_epochs": 30,
+ "epochs_run": 21,
+ "best_epoch": 13,
+ "best_val_dice_soft_global": 0.955572119002131,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 171.56619882583618,
+ "total_hours": 1.0081944198078578,
+ "parameters": 1946993,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

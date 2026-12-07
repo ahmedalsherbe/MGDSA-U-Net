@@ -1,0 +1,132 @@
+volume,subset,stratum,tumour_ml,source
+0,train,medium,6.404754639,other LiTS
+1,train,medium,16.42677872,other LiTS
+2,train,medium,8.49598991,other LiTS
+3,train,low,1.342726994,other LiTS
+4,valid,high,987.6564977,other LiTS
+5,train,low,0.4054157794,other LiTS
+6,train,medium,23.98448869,other LiTS
+7,valid,medium,18.14251235,other LiTS
+8,test_u,,14.96463933,other LiTS
+9,test_u,,14.9245285,other LiTS
+10,train,medium,14.39585556,other LiTS
+11,train,medium,4.761987549,other LiTS
+12,train,low,0.3382024765,other LiTS
+13,train,medium,16.99374297,other LiTS
+14,train,low,1.227573441,other LiTS
+15,train,low,0.3745913506,other LiTS
+16,train,high,147.5726682,other LiTS
+17,train,medium,16.69034172,other LiTS
+18,train,medium,6.941603619,other LiTS
+19,train,medium,8.380955531,other LiTS
+20,train,low,0.860366547,other LiTS
+21,train,medium,21.37000915,other LiTS
+22,train,medium,29.38885663,other LiTS
+23,train,medium,22.43739977,other LiTS
+24,train,low,0.9572804146,other LiTS
+25,train,low,0.1872401862,other LiTS
+26,train,medium,27.02762342,other LiTS
+27,train,high,71.63173389,other LiTS
+28,test_s,,214.268,IRCAD-origin
+29,test_s,,14.062,IRCAD-origin
+30,test_s,,14.252,IRCAD-origin
+31,test_s,,6.736,IRCAD-origin
+32,test_s,,0,IRCAD-origin
+33,test_s,,434.721,IRCAD-origin
+34,test_s,,0,IRCAD-origin
+35,test_s,,20.318,IRCAD-origin
+36,test_s,,39.484,IRCAD-origin
+37,test_s,,14.981,IRCAD-origin
+38,test_s,,0,IRCAD-origin
+39,test_s,,348.986,IRCAD-origin
+40,test_s,,122.48,IRCAD-origin
+41,test_s,,0,IRCAD-origin
+42,test_s,,1.638,IRCAD-origin
+43,test_s,,7.337,IRCAD-origin
+44,test_s,,185.99,IRCAD-origin
+45,test_s,,4.539,IRCAD-origin
+46,test_s,,41.416,IRCAD-origin
+47,test_s,,0,IRCAD-origin
+48,train,high,84.58606089,other LiTS
+49,train,medium,18.27769103,other LiTS
+50,train,medium,6.188413086,other LiTS
+51,valid,high,305.0776105,other LiTS
+52,train,medium,31.96275985,other LiTS
+53,valid,medium,6.534290367,other LiTS
+54,train,low,1.759053955,other LiTS
+55,train,low,3.101714194,other LiTS
+56,train,high,345.7714627,other LiTS
+57,valid,low,4.08114624,other LiTS
+58,train,low,1.348629939,other LiTS
+59,train,low,0.651417233,other LiTS
+60,train,medium,14.50843689,other LiTS
+61,train,low,4.186494365,other LiTS
+62,train,low,2.655366077,other LiTS
+63,train,low,1.884935618,other LiTS
+64,train,high,216.4387892,other LiTS
+65,train,low,0.5211900498,other LiTS
+66,train,medium,5.928311097,other LiTS
+67,train,low,0.6633805591,other LiTS
+68,train,medium,5.420382136,other LiTS
+69,valid,low,3.53870047,other LiTS
+70,train,high,53.87582267,other LiTS
+71,train,high,221.1406274,other LiTS
+72,train,medium,25.6807712,other LiTS
+73,train,low,2.142395752,other LiTS
+74,train,high,126.7650737,other LiTS
+75,train,medium,7.761391296,other LiTS
+76,train,high,266.4813147,other LiTS
+77,valid,medium,12.91287497,other LiTS
+78,train,medium,18.90251023,other LiTS
+79,train,medium,17.30719116,other LiTS
+80,train,high,82.49628067,other LiTS
+81,train,low,3.17024231,other LiTS
+82,train,high,44.30844135,other LiTS
+83,train,low,0.03778778012,other LiTS
+84,test_u,,217.6023597,other LiTS
+85,test_u,,4.520108035,other LiTS
+86,test_u,,1.979344334,other LiTS
+87,test_u,,0,other LiTS
+88,test_u,,116.2005808,other LiTS
+89,test_u,,0,other LiTS
+90,test_u,,122.4279636,other LiTS
+91,test_u,,0,other LiTS
+92,test_u,,0.9480274745,other LiTS
+93,test_u,,122.037984,other LiTS
+94,test_u,,30.72744114,other LiTS
+95,test_u,,1.124580874,other LiTS
+96,test_u,,15.79405279,other LiTS
+97,test_u,,265.1460881,other LiTS
+98,test_u,,229.7701342,other LiTS
+99,test_u,,5.234927279,other LiTS
+100,train,high,537.2021496,other LiTS
+101,train,high,131.6947314,other LiTS
+102,train,medium,17.17476578,other LiTS
+103,train,high,38.82406878,other LiTS
+104,train,high,134.6393836,other LiTS
+105,train,tumour-free,0,other LiTS
+106,train,tumour-free,0,other LiTS
+107,train,low,2.91232198,other LiTS
+108,train,high,618.6113163,other LiTS
+109,valid,medium,33.91577026,other LiTS
+110,valid,high,51.59366119,other LiTS
+111,train,low,3.571300261,other LiTS
+112,valid,low,0.3869900685,other LiTS
+113,train,high,41.1211333,other LiTS
+114,train,tumour-free,0,other LiTS
+115,train,tumour-free,0,other LiTS
+116,train,high,266.3519408,other LiTS
+117,train,high,382.5313264,other LiTS
+118,valid,high,348.1277456,other LiTS
+119,valid,tumour-free,0,other LiTS
+120,train,low,4.344962259,other LiTS
+121,train,low,2.012288057,other LiTS
+122,train,high,56.90100876,other LiTS
+123,train,high,191.5850312,other LiTS
+124,train,high,52.86941006,other LiTS
+125,train,low,0.5747889519,other LiTS
+126,valid,low,3.366874695,other LiTS
+127,train,low,0.1241562441,other LiTS
+128,train,high,139.5184913,other LiTS
+129,train,high,664.5948819,other LiTS
+130,train,high,452.6198844,other LiTS

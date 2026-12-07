@@ -1,0 +1,15 @@
+{
+ "experiment": "B3_without_merge",
+ "model": "without_merge",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 9,
+ "best_epoch": 1,
+ "best_val_dice_soft_global": 0.4660056764275986,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 463.4931561946869,
+ "total_hours": 1.1656103962659836,
+ "parameters": 2197088,
+ "device": "GPU",
+ "gpu": "Tesla T4"
+}

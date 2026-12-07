@@ -1,0 +1,17 @@
+{
+ "experiment": "C2_refined_r1",
+ "model": "refined_r1",
+ "data": "tumour",
+ "seed": 2026,
+ "batch_size": 4,
+ "max_epochs": 50,
+ "epochs_run": 17,
+ "best_epoch": 9,
+ "best_val_dice_soft_global": 0.47083385086305934,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 182.761132478714,
+ "total_hours": 0.8707235077354643,
+ "parameters": 2275502,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}

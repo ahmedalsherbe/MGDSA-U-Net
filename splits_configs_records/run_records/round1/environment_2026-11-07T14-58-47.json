@@ -1,0 +1,18 @@
+{
+ "time": "2026-11-07T14:58:47",
+ "device": "CPU",
+ "gpu": "",
+ "python": "3.13.18",
+ "tensorflow": "2.21.0",
+ "keras": "3.13.2",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "scipy": "1.16.3",
+ "sklearn": "1.6.1",
+ "nibabel": "5.4.2",
+ "pillow": "11.3.0",
+ "matplotlib": "3.10.0",
+ "config_version": "v1",
+ "config_hash": "8880a1946f4e",
+ "smoke_test": false
+}

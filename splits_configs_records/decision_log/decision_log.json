@@ -1,0 +1,150 @@
+[
+ {
+  "step": "5.4_gate_a",
+  "time": "2026-11-16T07:05:59",
+  "config": "f8763f993f19",
+  "smoke_test": false,
+  "rule": "mean liver Dice >= 0.9 and tumour coverage >= 0.99",
+  "values": {
+   "mean_liver_dice": 0.9481353704252306,
+   "min_liver_dice": 0.8231853860937978,
+   "tumour_coverage": 0.9653795792274016
+  },
+  "decision": {
+   "passed": false
+  }
+ },
+ {
+  "step": "5.4_liver_region",
+  "time": "2026-11-16T09:06:43",
+  "config": "a38282a5e95c",
+  "smoke_test": false,
+  "rule": "the setting with the smallest total validation region volume among those with mean liver Dice >= 0.90 and tumour coverage >= 0.99 (Gate A)",
+  "values": {
+   "k1_10mm": {
+    "mean_liver_dice": 0.9481,
+    "coverage": 0.9654,
+    "region_ml": 38731.6
+   },
+   "k1_15mm": {
+    "mean_liver_dice": 0.9481,
+    "coverage": 0.9768,
+    "region_ml": 47364.2
+   },
+   "k1_20mm": {
+    "mean_liver_dice": 0.9481,
+    "coverage": 0.9859,
+    "region_ml": 56841.7
+   },
+   "k1_30mm": {
+    "mean_liver_dice": 0.9481,
+    "coverage": 0.9969,
+    "region_ml": 78478.9
+   },
+   "k2_10mm": {
+    "mean_liver_dice": 0.9396,
+    "coverage": 0.9654,
+    "region_ml": 40217.6
+   },
+   "k2_15mm": {
+    "mean_liver_dice": 0.9396,
+    "coverage": 0.9768,
+    "region_ml": 49505.6
+   },
+   "k2_20mm": {
+    "mean_liver_dice": 0.9396,
+    "coverage": 0.9859,
+    "region_ml": 59713.5
+   },
+   "k2_30mm": {
+    "mean_liver_dice": 0.9396,
+    "coverage": 0.9969,
+    "region_ml": 83096.8
+   }
+  },
+  "decision": {
+   "passed": true,
+   "dilation_mm": 30.0,
+   "keep_components": 1
+  }
+ },
+ {
+  "step": "5.4_min_component_ml",
+  "time": "2026-11-16T09:07:49",
+  "config": "a38282a5e95c",
+  "smoke_test": false,
+  "rule": "highest mean per-patient validation Dice of B2_unet; ties go to the smaller value",
+  "values": {
+   "0.0": 0.3536813161973939,
+   "0.05": 0.35381841013807475,
+   "0.1": 0.3533771719157202,
+   "0.5": 0.3486290921207201
+  },
+  "decision": {
+   "min_component_ml": 0.05
+  }
+ },
+ {
+  "step": "5.6_gate_b",
+  "time": "2026-11-16T09:08:25",
+  "config": "a38282a5e95c",
+  "smoke_test": false,
+  "rule": "R1 >= U-Net - 0.01 (mean per-patient validation Dice after clean-up)",
+  "values": {
+   "refined_r1": 0.3892022733558315,
+   "unet": 0.35381841013807475
+  },
+  "decision": {
+   "passed": true
+  }
+ },
+ {
+  "step": "5.8_refined_version",
+  "time": "2026-11-16T13:16:58",
+  "config": "a38282a5e95c",
+  "smoke_test": false,
+  "rule": "R2 kept only if R2 >= R1 + 0.01",
+  "values": {
+   "refined_r1": 0.3892022733558315,
+   "refined_r2": 0.39984612580109946
+  },
+  "decision": {
+   "version": "refined_r2",
+   "primary_job": "C3_refined_r2"
+  }
+ },
+ {
+  "step": "5.8_model_list",
+  "time": "2026-11-16T13:16:58",
+  "config": "a38282a5e95c",
+  "smoke_test": false,
+  "rule": "all planned jobs; frozen before any round-two test prediction",
+  "values": {
+   "run_strengthening_this_session": true
+  },
+  "decision": {
+   "round1": [
+    "B1_complete",
+    "B2_unet",
+    "B3_without_merge",
+    "B4_without_mgdsmb",
+    "B5_standard_cbam",
+    "B6_attention_unet",
+    "B7_unet3plus"
+   ],
+   "round2": [
+    "C2_refined_r1",
+    "C3_refined_r2",
+    "C4_unet_seed1",
+    "S1_refined_no_attention",
+    "S2_refined_seed1",
+    "S3_refined_seed2",
+    "S4_refined_no_merge",
+    "S5_unet_seed2",
+    "S6_attention_unet_seed1",
+    "S7_attention_unet_seed2"
+   ],
+   "primary": "C3_refined_r2"
+  }
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "experiment": "B2_unet",
+ "model": "unet",
+ "protocol": "B",
+ "seed": 2026,
+ "epochs_run": 17,
+ "best_epoch": 9,
+ "best_val_dice_soft_global": 0.5706975588770831,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 93.30570697784424,
+ "total_hours": 0.4438674506876204,
+ "parameters": 1946993,
+ "device": "GPU",
+ "gpu": "Tesla T4"
+}

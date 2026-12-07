@@ -1,0 +1,17 @@
+{
+ "experiment": "S5_unet_seed2",
+ "model": "unet",
+ "data": "tumour",
+ "seed": 2028,
+ "batch_size": 4,
+ "max_epochs": 50,
+ "epochs_run": 14,
+ "best_epoch": 6,
+ "best_val_dice_soft_global": 0.5765867890466624,
+ "stop_reason": "early stopping",
+ "mean_epoch_seconds": 53.76920175552368,
+ "total_hours": 0.21194749659962125,
+ "parameters": 1946993,
+ "device": "GPU",
+ "gpu": "NVIDIA L4"
+}
